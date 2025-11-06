@@ -1,0 +1,26 @@
+# Ignore the large Power BI file (users can rebuild the dashboard using the CSVs)
+DE_MINI_PROJ_FINAL.pbix
+
+# Ignore raw data folders
+data/raw/
+t20_json_files/
+
+# Ignore processed data files if they are large or constantly changing
+# For this project, it's often useful to keep the CSVs, but uncomment if needed
+# data/processed/
+
+# Python specific ignores
+*.pyc
+__pycache__/
+.ipynb_checkpoints
+.vscode
+.env
+venv/
+tempCodeRunnerFile.py # Temporary execution file
+
+# Operating System specific ignores
+.DS_Store
+Thumbs.db
+
+# Key measures file (optional, depends on content)
+KEY_MEASURES
